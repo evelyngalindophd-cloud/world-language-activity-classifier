@@ -1,0 +1,61 @@
+activity_id,direction,label,predicted_label,correct
+A001,Conjugate each verb in the present tense to complete the chart.,SKILLBUILDING,SKILLBUILDING,True
+A002,Match each classroom object with the correct vocabulary word.,SKILLBUILDING,SKILLBUILDING,True
+A003,Fill in each blank with the correct form of ser or estar.,SKILLBUILDING,SKILLBUILDING,True
+A004,Repeat the following phrases after the recording and focus on pronunciation.,SKILLBUILDING,SKILLBUILDING,True
+A005,Circle the adjective that agrees with each noun.,SKILLBUILDING,SKILLBUILDING,True
+A006,Copy the new vocabulary words and write their English meanings.,SKILLBUILDING,COMMUNICATIVE,False
+A007,"Sort the words into the categories food, clothing, and transportation.",SKILLBUILDING,SKILLBUILDING,True
+A008,Choose the correct definite article for each noun.,SKILLBUILDING,SKILLBUILDING,True
+A009,Unscramble the letters to form a Spanish word from this lesson.,SKILLBUILDING,SKILLBUILDING,True
+A010,Label the parts of the house using words from the box.,SKILLBUILDING,SKILLBUILDING,True
+A011,Complete each sentence by selecting the correct preposition.,SKILLBUILDING,SKILLBUILDING,True
+A012,Underline all examples of the past tense in the paragraph.,SKILLBUILDING,SKILLBUILDING,True
+A013,Listen to each isolated word and mark the syllable that receives stress.,SKILLBUILDING,COMMUNICATIVE,False
+A014,Write the plural form of each noun.,SKILLBUILDING,SKILLBUILDING,True
+A015,Match each infinitive with its irregular past-tense form.,SKILLBUILDING,SKILLBUILDING,True
+A016,Replace the subject noun with the correct pronoun.,SKILLBUILDING,SKILLBUILDING,True
+A017,Use the model to transform each affirmative sentence into a negative sentence.,SKILLBUILDING,SKILLBUILDING,True
+A018,Select the picture that corresponds to each vocabulary word.,SKILLBUILDING,SKILLBUILDING,True
+A019,Complete the verb table with the missing endings.,SKILLBUILDING,SKILLBUILDING,True
+A020,Identify whether each noun is masculine or feminine.,SKILLBUILDING,SKILLBUILDING,True
+A021,Read the list and place each word in alphabetical order.,SKILLBUILDING,SKILLBUILDING,True
+A022,Listen and indicate whether the sound you hear is b or v.,SKILLBUILDING,SKILLBUILDING,True
+A023,Rewrite each sentence by changing the subject from singular to plural.,SKILLBUILDING,SKILLBUILDING,True
+A024,Choose the grammatically correct sentence in each pair.,SKILLBUILDING,SKILLBUILDING,True
+A025,Find ten cognates in the passage and list them in the chart.,SKILLBUILDING,SKILLBUILDING,True
+A026,Insert the missing accent marks in the following words.,SKILLBUILDING,SKILLBUILDING,True
+A027,Complete the crossword puzzle with unit vocabulary.,SKILLBUILDING,SKILLBUILDING,True
+A028,"Classify each verb as regular, stem-changing, or irregular.",SKILLBUILDING,SKILLBUILDING,True
+A029,Read each sentence and identify the direct object.,SKILLBUILDING,SKILLBUILDING,True
+A030,Practice the dialogue aloud twice using the printed script.,SKILLBUILDING,SKILLBUILDING,True
+A031,Ask a partner about three weekend activities and respond to two follow-up questions.,COMMUNICATIVE,COMMUNICATIVE,True
+A032,Write a message to a host family explaining your food preferences and asking what meals they usually prepare.,COMMUNICATIVE,COMMUNICATIVE,True
+A033,Read the train schedule and decide which route will get your group to the museum before noon.,COMMUNICATIVE,COMMUNICATIVE,True
+A034,Listen to the weather report and recommend what your friend should pack for the trip.,COMMUNICATIVE,COMMUNICATIVE,True
+A035,Create a short announcement persuading classmates to attend a cultural festival.,COMMUNICATIVE,COMMUNICATIVE,True
+A036,"With a partner, plan a birthday celebration while staying within the given budget.",COMMUNICATIVE,COMMUNICATIVE,True
+A037,Read the restaurant reviews and choose the best place for a family with two dietary restrictions.,COMMUNICATIVE,COMMUNICATIVE,True
+A038,Record a voice message describing a problem at your hotel and requesting a solution.,COMMUNICATIVE,COMMUNICATIVE,True
+A039,Interview a classmate about childhood routines and summarize one surprising difference.,COMMUNICATIVE,COMMUNICATIVE,True
+A040,Write a social media post recommending a local attraction to visiting students.,COMMUNICATIVE,COMMUNICATIVE,True
+A041,Listen to two students discuss their schedules and determine when they can meet to study.,COMMUNICATIVE,COMMUNICATIVE,True
+A042,Negotiate with your partner to choose three items for a shared apartment.,COMMUNICATIVE,COMMUNICATIVE,True
+A043,Read the candidate profiles and explain which person should lead the student committee.,COMMUNICATIVE,COMMUNICATIVE,True
+A044,Give your partner directions from the school to a place they select on the map.,COMMUNICATIVE,COMMUNICATIVE,True
+A045,Write an email to a teacher explaining why you missed class and asking how to make up the work.,COMMUNICATIVE,COMMUNICATIVE,True
+A046,Compare two vacation options and convince your group to select one.,COMMUNICATIVE,COMMUNICATIVE,True
+A047,Listen to the public-service announcement and tell your family what actions they should take.,COMMUNICATIVE,COMMUNICATIVE,True
+A048,Ask and answer questions with a partner to discover which five experiences you have in common.,COMMUNICATIVE,COMMUNICATIVE,True
+A049,Create a short review of a film for students who are deciding whether to watch it.,COMMUNICATIVE,COMMUNICATIVE,True
+A050,Read the apartment listings and select the best option for the client's stated needs.,COMMUNICATIVE,COMMUNICATIVE,True
+A051,Role-play a conversation in which you return a damaged purchase and request an exchange.,COMMUNICATIVE,COMMUNICATIVE,True
+A052,Explain to a new student how to follow three important school routines.,COMMUNICATIVE,COMMUNICATIVE,True
+A053,"Listen to the interviews and identify which speaker would be the best travel companion for you, giving reasons.",COMMUNICATIVE,COMMUNICATIVE,True
+A054,Write a note inviting a friend to an event and include the details they need to respond.,COMMUNICATIVE,COMMUNICATIVE,True
+A055,Discuss the community proposals with your group and agree on the one that should receive funding.,COMMUNICATIVE,COMMUNICATIVE,True
+A056,Read the infographic and present two recommendations that would help your class reduce waste.,COMMUNICATIVE,COMMUNICATIVE,True
+A057,"Call a partner acting as a clinic receptionist, describe your symptoms, and arrange an appointment.",COMMUNICATIVE,COMMUNICATIVE,True
+A058,Write a paragraph comparing a family tradition with one described by a student from another culture.,COMMUNICATIVE,COMMUNICATIVE,True
+A059,Listen to the voicemail and write an appropriate reply that addresses both requests.,COMMUNICATIVE,COMMUNICATIVE,True
+A060,Use the event calendar to plan a two-day itinerary that matches your visitor's interests.,COMMUNICATIVE,COMMUNICATIVE,True
